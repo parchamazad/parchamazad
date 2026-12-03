@@ -1,7 +1,7 @@
 <a href="https://parchamazad.com/">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-<img src="banner-light.svg" width="100%" alt="Mahdi Parcham Azad. An outside view before you commit. Board advisor in cosmetics and personal care; independent researcher in strategic foresight and AI.">
+<source media="(prefers-color-scheme: dark)" srcset="https://parchamazad.com/assets/github/banner-dark.svg">
+<img src="https://parchamazad.com/assets/github/banner-light.svg" width="100%" alt="Mahdi Parcham Azad. An outside view before you commit. Board advisor in cosmetics and personal care; independent researcher in strategic foresight and AI.">
 </picture>
 </a>
 
