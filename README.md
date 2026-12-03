@@ -9,6 +9,12 @@ I help boards question what looks obvious. I have advised the board of a cosmeti
 
 I also work as an independent researcher. I combine strategic foresight, game theory and complex systems to test plans before boards commit to them.
 
+### Speaking
+
+<img src="https://parchamazad.com/assets/github/speaking.jpg" width="100%" alt="Mahdi Parcham Azad speaking at a conference">
+
+I speak on private label, strategic foresight, and what AI does to judgment.
+
 ### Writing
 
 | | |
