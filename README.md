@@ -26,6 +26,10 @@ I speak on private label, strategic foresight, and what AI does to judgment.
 | Sep 2025 | [Session Bias Pollution: The Hidden Risk in AI Conversations](https://parchamazad.medium.com/session-bias-pollution-the-hidden-risk-in-ai-conversations-5bd3650373bc) |
 | Aug 2025 | [The Darkness of Knowing: How AI Flattery Makes the King Naked](https://parchamazad.medium.com/the-darkness-of-knowing-how-ai-flattery-makes-the-king-naked-f8f9e4d657da) |
 
+### Hobby research
+
+[Quantum Computing, Explained](https://parchamazad.com/quantum/): an interactive walkthrough with experiments you run in your browser. The source is in [quantum-explained](https://github.com/parchamazad/quantum-explained).
+
 ### Write to me
 
 [![Website](https://img.shields.io/badge/parchamazad.com-14213D?style=flat-square)](https://parchamazad.com/)
