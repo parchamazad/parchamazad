@@ -28,6 +28,8 @@ I speak on private label, strategic foresight, and what AI does to judgment.
 
 ### Hobby research
 
+[Complexity Lab](https://parchamazad.com/complexity/): twelve live simulations, from flocks and sandpiles to epidemics and unequal wealth. The notebooks and Python code are in [complexity-lab](https://github.com/parchamazad/complexity-lab).
+
 [Quantum Computing, Explained](https://parchamazad.com/quantum/): an interactive walkthrough with experiments you run in your browser. The source is in [quantum-explained](https://github.com/parchamazad/quantum-explained).
 
 ### Write to me
