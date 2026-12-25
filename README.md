@@ -28,6 +28,8 @@ I speak on private label, strategic foresight, and what AI does to judgment.
 
 ### Hobby research
 
+[Remath Lab](https://parchamazad.com/remath-lab/): fourteen interactive maths modules, from the number line to chaos and game theory. I made it to keep my own mind active. The source is in [remath-lab](https://github.com/parchamazad/remath-lab).
+
 [Complexity Lab](https://parchamazad.com/complexity/): twelve live simulations, from flocks and sandpiles to epidemics and unequal wealth. The notebooks and Python code are in [complexity-lab](https://github.com/parchamazad/complexity-lab).
 
 [Quantum Computing, Explained](https://parchamazad.com/quantum/): an interactive walkthrough with experiments you run in your browser. The source is in [quantum-explained](https://github.com/parchamazad/quantum-explained).
