@@ -19,6 +19,7 @@ I speak on private label, strategic foresight, and what AI does to judgment.
 
 | | |
 |---|---|
+| Dec 2026 | [Two AI models followed the lira’s slide. Neither warned of Egypt’s devaluation.](https://parchamazad.medium.com/two-ai-models-followed-the-liras-slide-neither-warned-of-egypt-s-devaluation-3d179880ca71) |
 | Nov 2025 | [The Destination Mindset: How We Lost the Ability to Watch People Think](https://parchamazad.medium.com/the-destination-mindset-how-we-lost-the-ability-to-watch-people-think-4ab01eb0b691) |
 | Nov 2025 | [When “Verified Truth” Becomes a Tool of Control](https://parchamazad.medium.com/when-verified-truth-becomes-a-tool-of-control-6be3c3af0ab5) |
 | Sep 2025 | [The Cost of Holding the Wheel: Why Sustainable Growth Demands Generational Renewal](https://parchamazad.medium.com/the-cost-of-holding-the-wheel-why-sustainable-growth-demands-generational-renewal-3bc63b8970fb) |
